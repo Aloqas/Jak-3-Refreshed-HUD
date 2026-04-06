@@ -1,6 +1,8 @@
 # Jak 3 - Refreshed HUD
 Handmade HD HUD texture pack for the OpenGOAL PC port of Jak 3.
 
+Currently the maps can't be upscaled, but if that is to change I'll update this pack with them included.
+
 ## Setup
 1. Download latest release
 2. Open the OpenGOAL Launcher
